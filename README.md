@@ -78,11 +78,7 @@ A base de dados é composta por duas tabelas relacionadas pelo campo `cliente_id
 
 <!-- Insira abaixo a imagem do seu dashboard -->
 
-![Dashboard de Atendimento ao Cliente](imagens/dashboard.png)
-
-<!-- Substitua pelo link público do relatório -->
-
-[Visualizar relatório interativo no Power BI](LINK_DO_RELATORIO)
+![Dashboard de Atendimento ao Cliente](relatório_visual.png)
 
 ## Análise e recomendações
 
