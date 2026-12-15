@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/banner.png" alt="banner">
+  <img src="banner.png" alt="banner">
 </p>
 
 # Atendimento ao Cliente | Análise de Desempenho do SAC
